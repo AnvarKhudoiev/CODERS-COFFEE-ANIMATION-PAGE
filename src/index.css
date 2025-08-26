@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f97316;
+  --color-primaryDark: #e86f00;
+  --color-lightOrange: #f1dabf;
+  --color-darkGray: #1a1f25;
+  --color-lightGray: #272c35;
+
+  --container-padding: 1rem;
+  --container-padding-sm: 2rem;
+}
+
+@layer utilities {
+  .img-shadow {
+    filter: drop-shadow(40px 50px 25px #0f1115);
+  }
+
+  .img-shadow2 {
+    filter: drop-shadow(10px 30px 15px #3030307a);
+  }
+
+  .input-style {
+    border-radius: .375rem;
+    border-width: 1px;
+    --tw-border-opacity: 1;
+    border-color: rgb(156 163 175 / var(--tw-border-opacity));
+    padding: .5rem 1rem;
+  }
+
+  .primary-btn {
+    border-radius: .375rem;
+    --tw-bg-opacity: 1;
+    background-color: rgb(241 149 9 / var(--tw-bg-opacity));
+    padding: .5rem 1rem;
+    --tw-text-opacity: 1;
+    color: rgb(255 255 255 / var(--tw-text-opacity));
+    transition-duration: .2s;
+  }
+
+  .bg-image {
+    background-image: url('assets/coffee-cover.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+  }
+}
